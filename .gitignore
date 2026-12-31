@@ -1,0 +1,12 @@
+# Godot generated/imported data
+.godot/
+.import/
+
+# Exported builds
+/builds/
+/exports/
+*.apk
+*.aab
+*.ipa
+*.exe
+*.app
